@@ -9,7 +9,7 @@ using ModernEdi;
 
 namespace ModernEdi.Model;
 
-/// <summary>An exact-output test for the existing Mapper engines. Whitespace, line endings, ordering, and delimiters are significant. Incoming X12 Mapper requires application/edi-x12 and null params; its zero-based group and transaction selectors may be null. Outgoing JSLT/XSLT requires JSON/XML input and null selectors; params is an object or null. Outgoing cases may additionally select validateX12 to check the generated document against the mapping&#39;s X12 specification using the normal preview/send envelope preparation. No execution results or timestamps belong in this source document. </summary>
+/// <summary>An exact-output test for the existing Mapper engines. Whitespace, line endings, ordering, and delimiters are significant. Incoming X12 Mapper requires application/edi-x12 and null params; its zero-based group and transaction selectors may be null. Outgoing cases preserve the Run content type, including media-type parameters; JSLT accepts JSON and XSLT accepts JSON, XML, or text through the existing transform engines. Outgoing selectors must be null; params is an object or null. Outgoing cases may additionally select validateX12 to check the generated document against the mapping&#39;s X12 specification using the normal preview/send envelope preparation. No execution results or timestamps belong in this source document. </summary>
 
 public sealed class MappingRegressionCase
 {
@@ -33,7 +33,7 @@ public sealed class MappingRegressionCase
     [JsonRequired]
     public string Input { get; set; } = default!;
 
-    /// <summary></summary>
+    /// <summary>Exact input content type from Run, including parameters and vendor subtypes. The selected transform engine validates the input format when the case runs. Incoming X12 Mapper cases require application/edi-x12.</summary>
     [JsonPropertyName("contentType")]
     [JsonRequired]
     public string ContentType { get; set; } = default!;

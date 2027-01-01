@@ -1,7 +1,7 @@
 {
   "apiVersion": "1.36.0",
   "generatorVersion": "7.24.0",
-  "bundledSpecificationSha256": "6bf52ed80ac7a03d72570d392aefeb14a69567fb9463e44aecf2aa4a4f7d8833",
+  "bundledSpecificationSha256": "c89775e23c451106e4071c9c5f4eb92077a1215b61d9498cd04cfba660bcea5b",
   "operations": [
     {
       "operationId": "acknowledgeMappedOutput",
@@ -533,7 +533,7 @@
     "Model/MappingOutputConfiguration.cs": "34a9405c9bb8f46dd1dac27e23c36abf91e272b53561b38878d9815ae7a5abb9",
     "Model/MappingOutputDelivery.cs": "daa0389240c2ac50d03343a9db92609c2349c918500c949dd13d81ece552cac8",
     "Model/MappingPurpose.cs": "3cbfc5fe75dd2fb1e5aa10631d327ffe97c70b5531e8db52657e56ff04637463",
-    "Model/MappingRegressionCase.cs": "9d4091c372d62cb884dac2d137e3b53400297cb4681e9d60a0fea55698130f48",
+    "Model/MappingRegressionCase.cs": "4e97f0e5b4abbdec35e8c7e583c4d413df841e8e40b4723b86728185092392ca",
     "Model/MappingResponse.cs": "124e59d9cf4e85f979150f545945c608198f84198fa3b1c8a0defb2435554792",
     "Model/MappingRuntimeFailureResponse.cs": "d8d5a96c5990533c9669fc656e0ad167b2ac4f2bf6dce02e3b886d141db572c5",
     "Model/MappingRuntimeFailuresResponse.cs": "b8ce3b89a2bf3d08d9cddc9008cf6039a18a7e6015117d5834bc5b17125cb345",

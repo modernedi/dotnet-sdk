@@ -1,5 +1,5 @@
 {
-  "bundledSpecificationSha256": "6bf52ed80ac7a03d72570d392aefeb14a69567fb9463e44aecf2aa4a4f7d8833",
+  "bundledSpecificationSha256": "c89775e23c451106e4071c9c5f4eb92077a1215b61d9498cd04cfba660bcea5b",
   "cases": [
     {
       "id": "acknowledgeMappedOutput/200/default",
@@ -1366,6 +1366,141 @@
         "functionalGroupIndex": null,
         "transactionIndex": null,
         "expectedOutput": "exact\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/application/json",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "application/json",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/Application/JSON; charset=utf-8",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "Application/JSON; charset=utf-8",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/ application/vnd.example+json ",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": " application/vnd.example+json ",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/application/xml",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "application/xml",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/text/xml; charset=utf-8",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "text/xml; charset=utf-8",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/Application/Vnd.Example+XML; charset=utf-8",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "Application/Vnd.Example+XML; charset=utf-8",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/text/plain",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "text/plain",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/text/csv; charset=utf-8",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "text/csv; charset=utf-8",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
+      }
+    },
+    {
+      "id": "mapping-case-content-type/application/octet-stream",
+      "schema": "MappingRegressionCase",
+      "value": {
+        "id": "example",
+        "name": "Synthetic fixture",
+        "comparison": "EXACT_TEXT",
+        "input": "synthetic input",
+        "contentType": "application/octet-stream",
+        "params": null,
+        "functionalGroupIndex": null,
+        "transactionIndex": null,
+        "expectedOutput": "exact\r\n"
       }
     },
     {
